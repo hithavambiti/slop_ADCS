@@ -1,0 +1,2 @@
+/usr/bin/ar qc libadcs_core.a CMakeFiles/adcs_core.dir/src/control/control_pdr.cpp.o CMakeFiles/adcs_core.dir/src/determination/quat_quest.cpp.o CMakeFiles/adcs_core.dir/src/env/attitude.cpp.o CMakeFiles/adcs_core.dir/src/env/dynamics.cpp.o CMakeFiles/adcs_core.dir/src/env/time_orbit.cpp.o CMakeFiles/adcs_core.dir/src/env/wrldmagm.cpp.o CMakeFiles/adcs_core.dir/src/sensors/photodiode.cpp.o CMakeFiles/adcs_core.dir/src/workspace/generator.cpp.o CMakeFiles/adcs_core.dir/src/workspace/workspace_csv.cpp.o
+/usr/bin/ranlib libadcs_core.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/murrell_mekf.dir/link.d CMakeFiles/murrell_mekf.dir/apps/murrell_mekf.cpp.o -o murrell_mekf  libadcs_core.a

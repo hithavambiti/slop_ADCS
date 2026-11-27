@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/quest_main.dir/link.d CMakeFiles/quest_main.dir/apps/quest_main.cpp.o -o quest_main  libadcs_core.a

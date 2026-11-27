@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/test_photodiode.dir/link.d CMakeFiles/test_photodiode.dir/tests/test_photodiode.cpp.o -o test_photodiode  libadcs_core.a

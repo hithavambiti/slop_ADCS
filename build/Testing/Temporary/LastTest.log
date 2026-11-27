@@ -1,0 +1,150 @@
+Start testing: Nov 28 02:52 IST
+----------------------------------------------------------
+1/4 Testing: test_control_pdr
+1/4 Test: test_control_pdr
+Command: "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/test_control_pdr"
+Directory: /home/steve/fuckaround/Anant ADCS Library/ADCS-1/build
+"test_control_pdr" start time: Nov 28 02:52 IST
+Output:
+----------------------------------------------------------
+test_control_pdr: ALL PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_control_pdr" end time: Nov 28 02:52 IST
+"test_control_pdr" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: test_determination
+2/4 Test: test_determination
+Command: "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/test_determination"
+Directory: /home/steve/fuckaround/Anant ADCS Library/ADCS-1/build
+"test_determination" start time: Nov 28 02:52 IST
+Output:
+----------------------------------------------------------
+PASS  Quat_QUEST recovers known attitude from noiseless vectors (max |A_est-A_true|)   (1.360e-15)
+PASS  Quat_QUEST with 1e-3 perturbations is within 0.2 deg (deg)   (6.044e-02)
+PASS  attitude_matrix == listing formula incl. trailing transpose
+PASS  attitude_matrix orthonormal
+PASS  generated workspace shapes (3xN, 3x6xN, 3x6), N=5600
+PASS  |Magnetic_Field_Body| == |Magnetic_Field_ECI| (max rel diff)   (6.189e-16)
+PASS  |Sun_Intensity_Satellite| == 1   (3.331e-16)
+PASS  |Sun_Intensity_Body| == 1   (6.661e-16)
+PASS  Magnetic_Field_Body == A(q_true)*Magnetic_Field_ECI (max rel diff)   (0.000e+00)
+PASS  A(q_true)*Area(:,f,T) == Area_Body(:,f) for f=1,6,2 (m^2)   (3.469e-17)
+PASS  theta == 0 with the true attitude, faces 1/6/2 (deg)   (0.000e+00)
+PASS  orbit radius within 1 km of a=6978 km (e=7.15e-5 -> ae=499 m) (m)   (4.989e+02)
+      |B| range over the orbit: 18743 .. 48150 nT
+PASS  |B| in a plausible 600 km LEO range (15000..60000 nT)
+PASS  sun declination ~0 at 2019-03-21 epoch (deg)   (9.117e-02)
+PASS  Area_Body column order 1:+x(0.03) 2:+y(0.01) ... 6:-z(-0.03)
+PASS  torque-free truth: |J w| conserved to 0.1 % over N steps   (3.326e-04)
+PASS  truth quaternions unit norm   (2.220e-16)
+PASS  workspace CSV round trip is exact (17 digits)   (0.000e+00)
+ALL PASSED: 0 failure(s)
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_determination" end time: Nov 28 02:52 IST
+"test_determination" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: test_env_dynamics
+3/4 Test: test_env_dynamics
+Command: "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/test_env_dynamics"
+Directory: /home/steve/fuckaround/Anant ADCS Library/ADCS-1/build
+"test_env_dynamics" start time: Nov 28 02:52 IST
+Output:
+----------------------------------------------------------
+PASS  decyear 2019-03-21 00:00
+PASS  decyear 2019-03-21 03:28 (sim start)
+PASS  decyear seconds carry 3600 s
+PASS  decyear seconds carry 11600 s
+PASS  decyear carry into next (leap) year
+PASS  decyear leap year 2020-03-01
+PASS  decyear leap year 2000 (div by 400)
+PASS  decyear non-leap 2100 (div by 100)
+PASS  decyear 2015-01-01 == 2015.0 exactly
+PASS  position_eci circular orbit |r| == a (max error, m)
+PASS  position_eci e=0.3 |r| == a(1-e cosE) (Kepler consistency, m)
+PASS  position_eci e=0.3 r in orbit plane (r . h_hat, m)
+PASS  position_eci perigee at M=0 along P-vector
+PASS  ecef2eci orthonormal T=0.000000
+PASS  ecef2eci det == 1 T=0.000000
+PASS  ecef2eci orthonormal T=1234.500000
+PASS  ecef2eci det == 1 T=1234.500000
+PASS  ecef2eci orthonormal T=11600.000000
+PASS  ecef2eci det == 1 T=11600.000000
+PASS  ecef2eci orthonormal T=86164.000000
+PASS  ecef2eci det == 1 T=86164.000000
+PASS  ecef2eci quarter turn: x_ecef -> y_eci
+PASS  Lat_Long lat of (1/2,1/2,1/sqrt2) at T=0
+PASS  Lat_Long long of (1/2,1/2,1/sqrt2) at T=0
+PASS  Lat_Long long of -x is +/-180
+PASS  Lat_Long lat after quarter turn
+PASS  Lat_Long long after quarter turn
+PASS  Lat_Long theta0 = 30 deg
+PASS  Lat_Long o ecef2eci lat round trip
+PASS  Lat_Long o ecef2eci long round trip
+PASS  attitude_matrix orthonormal
+PASS  attitude_matrix det == 1
+PASS  attitude_matrix A(q)v == q* v q (frame rotation)
+PASS  attitude_matrix 90 deg about z: x_I -> -y_B
+PASS  attitude_matrix identity q
+PASS  Omega skew-symmetric
+PASS  Omega^2 == -|w|^2 I4
+PASS  sig == MATLAB sign
+      torque-free 10 s: dt=1e-3 dE/E=2.424e-04 dH/H=1.398e-04 ; dt=5e-4 dE/E=1.212e-04 dH/H=6.991e-05
+PASS  Satellite_Rotation torque-free energy/momentum drift < 1e-3 (dt=1e-3, 10 s)
+PASS  Satellite_Rotation drift ~ O(dt) (halves with dt)
+PASS  Satellite_Rotation J w_dot + w x Jw == L
+PASS  Satellite_Rotation explicit Euler step
+PASS  Quaternion_Dynamics keeps |q| == 1
+      constant-w closed form after 100 s: max |q - q_exact| = 2.131e-05
+PASS  Quaternion_Dynamics matches closed form exp(0.5 Omega t) q0
+PASS  Quaternion_Dynamics consistent with dA/dt = -[w x]A
+PASS  wrldmagm NOAA test value 2015.0 h=0km lat=80 lon=0 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2015.0 h=0km lat=0 lon=120 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2015.0 h=0km lat=-80 lon=240 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2015.0 h=100km lat=80 lon=0 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2015.0 h=100km lat=0 lon=120 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2015.0 h=100km lat=-80 lon=240 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=0km lat=80 lon=0 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=0km lat=0 lon=120 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=0km lat=-80 lon=240 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=100km lat=80 lon=0 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=100km lat=0 lon=120 (max |dXYZ| nT, table rounded to 0.1)
+PASS  wrldmagm NOAA test value 2017.5 h=100km lat=-80 lon=240 (max |dXYZ| nT, table rounded to 0.1)
+      |B| at 600 km, 2019.22: min 17763.4 nT, max 49853.9 nT
+PASS  wrldmagm |B| at 600 km plausible (15000..65000 nT, max > 40000)
+PASS  wrldmagm finite and continuous at the geographic pole
+PASS  wrldmagm rejects unsupported model epochs
+
+60 passed, 0 failed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_env_dynamics" end time: Nov 28 02:52 IST
+"test_env_dynamics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: test_photodiode
+4/4 Test: test_photodiode
+Command: "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/test_photodiode"
+Directory: /home/steve/fuckaround/Anant ADCS Library/ADCS-1/build
+"test_photodiode" start time: Nov 28 02:52 IST
+Output:
+----------------------------------------------------------
+test_photodiode: ALL PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_photodiode" end time: Nov 28 02:52 IST
+"test_photodiode" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 02:52 IST

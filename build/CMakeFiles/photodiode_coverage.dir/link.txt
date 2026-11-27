@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/photodiode_coverage.dir/link.d CMakeFiles/photodiode_coverage.dir/apps/photodiode_coverage.cpp.o -o photodiode_coverage  libadcs_core.a

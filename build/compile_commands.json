@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/control/control_pdr.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/control/control_pdr.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/control/control_pdr.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/control/control_pdr.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/determination/quat_quest.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/determination/quat_quest.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/determination/quat_quest.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/determination/quat_quest.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/env/attitude.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/attitude.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/attitude.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/env/attitude.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/env/dynamics.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/dynamics.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/dynamics.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/env/dynamics.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/env/time_orbit.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/time_orbit.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/time_orbit.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/env/time_orbit.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/env/wrldmagm.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/wrldmagm.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/env/wrldmagm.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/env/wrldmagm.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/sensors/photodiode.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/sensors/photodiode.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/sensors/photodiode.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/sensors/photodiode.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/workspace/generator.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/workspace/generator.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/workspace/generator.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/workspace/generator.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/adcs_core.dir/src/workspace/workspace_csv.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/workspace/workspace_csv.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/src/workspace/workspace_csv.cpp",
+  "output": "CMakeFiles/adcs_core.dir/src/workspace/workspace_csv.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/detumbling_wxB.dir/apps/detumbling_wxB.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/detumbling_wxB.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/detumbling_wxB.cpp",
+  "output": "CMakeFiles/detumbling_wxB.dir/apps/detumbling_wxB.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/murrell_mekf.dir/apps/murrell_mekf.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/murrell_mekf.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/murrell_mekf.cpp",
+  "output": "CMakeFiles/murrell_mekf.dir/apps/murrell_mekf.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/photodiode_coverage.dir/apps/photodiode_coverage.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/photodiode_coverage.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/photodiode_coverage.cpp",
+  "output": "CMakeFiles/photodiode_coverage.dir/apps/photodiode_coverage.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/plotty.dir/apps/plotty.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/plotty.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/plotty.cpp",
+  "output": "CMakeFiles/plotty.dir/apps/plotty.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/pointing_regulation_pdr.dir/apps/pointing_regulation_pdr.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/pointing_regulation_pdr.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/pointing_regulation_pdr.cpp",
+  "output": "CMakeFiles/pointing_regulation_pdr.dir/apps/pointing_regulation_pdr.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/quest_main.dir/apps/quest_main.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/quest_main.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/apps/quest_main.cpp",
+  "output": "CMakeFiles/quest_main.dir/apps/quest_main.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/test_control_pdr.dir/tests/test_control_pdr.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_control_pdr.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_control_pdr.cpp",
+  "output": "CMakeFiles/test_control_pdr.dir/tests/test_control_pdr.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/test_determination.dir/tests/test_determination.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_determination.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_determination.cpp",
+  "output": "CMakeFiles/test_determination.dir/tests/test_determination.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/test_env_dynamics.dir/tests/test_env_dynamics.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_env_dynamics.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_env_dynamics.cpp",
+  "output": "CMakeFiles/test_env_dynamics.dir/tests/test_env_dynamics.cpp.o"
+},
+{
+  "directory": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build",
+  "command": "/usr/bin/c++ -DADCS1_DATA_DIR=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/data\\\"\" -DADCS1_LIBRARY_ROOT=\"\\\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/..\\\"\" -I\"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/include\" -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -o CMakeFiles/test_photodiode.dir/tests/test_photodiode.cpp.o -c \"/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_photodiode.cpp\"",
+  "file": "/home/steve/fuckaround/Anant ADCS Library/ADCS-1/tests/test_photodiode.cpp",
+  "output": "CMakeFiles/test_photodiode.dir/tests/test_photodiode.cpp.o"
+}
+]

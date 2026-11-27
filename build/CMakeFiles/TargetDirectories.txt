@@ -1,0 +1,14 @@
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/adcs_core.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/detumbling_wxB.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/murrell_mekf.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/photodiode_coverage.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/plotty.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/pointing_regulation_pdr.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/quest_main.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/test_control_pdr.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/test_determination.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/test_env_dynamics.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/test_photodiode.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/test.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/edit_cache.dir
+/home/steve/fuckaround/Anant ADCS Library/ADCS-1/build/CMakeFiles/rebuild_cache.dir

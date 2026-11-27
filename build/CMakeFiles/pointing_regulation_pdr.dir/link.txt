@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/pointing_regulation_pdr.dir/link.d CMakeFiles/pointing_regulation_pdr.dir/apps/pointing_regulation_pdr.cpp.o -o pointing_regulation_pdr  libadcs_core.a
